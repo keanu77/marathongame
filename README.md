@@ -125,6 +125,8 @@ pnpm dev
 
 開發伺服器預設位於 `http://localhost:5173`。
 
+需要用手機測試時，執行 `pnpm dev:phone`，再用手機開啟終端機顯示的 `Network` 網址。同一個區域網路上的其他裝置也能連到這個開發伺服器，請只在信任的網路使用。測試完請按 `Ctrl+C` 關閉伺服器。
+
 `pnpm dev` 適合開發純遊戲畫面；要連同本機 Functions 與隔離的本機 D1 一起測試，先建立 `.dev.vars`（不要提交）：
 
 ```dotenv
